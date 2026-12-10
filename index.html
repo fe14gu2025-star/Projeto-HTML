@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Gustavo - Portfólio</title>
+    <!-- Importando a fonte Poppins do Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f1f5f9; /* Fundo claro suave */
+            color: #1e293b;
+            margin: 0;
+            padding: 24px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .cartao {
+            background-color: #ffffff; /* Cartão branco limpo */
+            max-width: 840px;
+            width: 90%;
+            border-radius: 16px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #16a34a, #065f46); /* Degradê verde moderno */
+            color: white;
+            padding: 26px 35px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header span {
+            font-size: 14px;
+            color: #dcfce7;
+        }
+
+        .conteudo {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            padding: 35px;
+        }
+
+        .conteudo img {
+            width: 260px;
+            height: 260px;
+            flex-shrink: 0;
+            object-fit: cover;
+            object-position: center top; /* Mantém o rosto bem enquadrado */
+            border-radius: 14px;
+            border: 3px solid #16a34a;
+            box-shadow: 0 8px 20px rgba(22, 163, 74, 0.15);
+        }
+
+        .texto p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #475569;
+            margin-top: 0;
+        }
+
+        .texto h2 {
+            font-size: 17px;
+            color: #16a34a;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        .hobbies {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hobbies li {
+            background-color: #f0fdf4;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .hobbies li:hover {
+            transform: translateY(-2px);
+            background-color: #dcfce7;
+        }
+
+        .secao-extra {
+            padding: 0 35px 35px 35px;
+        }
+
+        .secao-extra h2 {
+            font-size: 17px;
+            color: #16a34a;
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 22px;
+            font-size: 14px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f0fdf4;
+            color: #15803d;
+            font-weight: 600;
+        }
+
+        td {
+            color: #475569;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f8fafc;
+        }
+
+        .box-link {
+            background-color: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-radius: 12px;
+            padding: 15px 18px;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .box-link span {
+            font-size: 14px;
+            font-weight: 600;
+            color: #15803d;
+        }
+
+        .box-link a {
+            color: #ffffff;
+            background-color: #16a34a;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .box-link a:hover {
+            background-color: #15803d;
+            transform: translateY(-1px);
+        }
+
+        .player-musica {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 15px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .player-musica span {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        audio {
+            height: 36px;
+        }
+
+        footer {
+            background-color: #f8fafc;
+            text-align: center;
+            padding: 16px;
+            font-size: 13px;
+            color: #64748b;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        @media (max-width: 650px) {
+            .conteudo {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hobbies {
+                justify-content: center;
+            }
+            .box-link,
+            .player-musica {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cartao">
+        <header>
+            <h1>Felipe Gustavo</h1>
+            <span>Estudante de Programação • Araçariguama, SP</span>
+        </header>
+
+        <nav aria-label="Navegação principal" style="text-align:center;padding:1rem">
+            <a href="/" aria-current="page">Portfólio</a> · <a href="/visitas">Livro de visitas</a>
+        </nav>
+
+        <main class="conteudo">
+            <!-- Salve a imagem com o nome foto.png na mesma pasta do arquivo .html -->
+            <img src="foto.png" alt="Foto de perfil de Felipe Gustavo">
+
+            <div class="texto">
+                <p>E aí! Meu nome é Felipe, tenho 15 anos e moro no interior de São Paulo. Curto informática e atualmente estou fazendo curso de programação no CID, em Araçariguama, com o Professor Paulo.</p>
+                
+                <h2>No meu tempo livre, eu curto:</h2>
+                <ul class="hobbies">
+                    <li>💻 Informática e programação</li>
+                    <li>🚲 Dar um rolê de bike</li>
+                    <li>⚽ Jogar uma bola com a galera</li>
+                    <li>🏍️ Andar de moto</li>
+                </ul>
+            </div>
+        </main>
+
+        <section class="secao-extra">
+            <h2>Minha Rotina e Estudos</h2>
+            <table>
+                <tr>
+                    <th>Atividade</th>
+                    <th>Onde / Responsável</th>
+                    <th>Foco</th>
+                </tr>
+                <tr>
+                    <td>Curso de Programação</td>
+                    <td>CID - Araçariguama (Prof. Paulo)</td>
+                    <td>Lógica, informática e desenvolvimento</td>
+                </tr>
+                <tr>
+                    <td>Criação de Sites</td>
+                    <td>Aulas e Projetos</td>
+                    <td>Estrutura em HTML e visual com CSS</td>
+                </tr>
+                <tr>
+                    <td>Bike, Moto e Futebol</td>
+                    <td>Interior de SP</td>
+                    <td>Lazer e tempo livre</td>
+                </tr>
+            </table>
+
+            <!-- Link clicável para o vídeo no YouTube -->
+            <div class="box-link">
+                <span>▶️ Assistir vídeo recomendado:</span>
+                <a href="https://youtu.be/S9uPNppGsGo?si=GJhr9Zg5cOrl-zdO" target="_blank" rel="noopener noreferrer">Abrir no YouTube</a>
+            </div>
+
+            <iframe src="https://www.youtube-nocookie.com/embed/S9uPNppGsGo"
+                title="Vídeo recomendado" loading="lazy" allowfullscreen
+                style="width:100%;aspect-ratio:16/9;border:0"></iframe>
+
+            <!-- Deixe O_Vento_no_Rosto.mp3 na mesma pasta do arquivo .html -->
+            <div class="player-musica">
+                <span>🎵 Som da página:</span>
+                <audio controls preload="none">
+                    <source src="O_Vento_no_Rosto.mp3" type="audio/mpeg">
+                    Seu navegador não suporta o player de áudio.
+                </audio>
+            </div>
+        </section>
+
+        <footer>
+            Desenvolvido por Felipe Gustavo • 2026
+        </footer>
+    </div>
+
+</body>
+</html>

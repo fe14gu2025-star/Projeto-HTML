@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livro de visitas | Felipe Gustavo</title>
+<style>
+  body { font: 1rem system-ui, sans-serif; margin: 0; background: #eef2ff; color: #172554; }
+  main { background: white; max-width: 38rem; margin: 2rem auto; padding: 1.5rem; border-radius: 1rem; }
+  label { display: block; margin-top: 1rem; }
+  input, select, button { font: inherit; padding: .55rem; max-width: 100%; }
+  button { margin-top: 1rem; background: #1e40af; color: white; border: 0; border-radius: .4rem; cursor: pointer; }
+</style>
+<main>
+  <nav aria-label="Navegação principal"><a href="/">Portfólio</a> · <a href="/visitas" aria-current="page">Livro de visitas</a></nav>
+  <h1>Livro de visitas</h1>
+  <!-- feedback -->
+  <form method="post" action="/visitas">
+    <label for="nome">Nome ou apelido</label>
+    <input id="nome" name="nome" maxlength="60" required>
+    <label for="assunto">Assunto</label>
+    <select id="assunto" name="assunto" required>
+      <option value="">Escolha um assunto</option>
+      <option>Programação</option>
+      <option>Portfólio</option>
+      <option>Outro</option>
+    </select>
+    <label for="mensagem">Mensagem</label>
+    <input id="mensagem" name="mensagem" maxlength="280" required>
+    <div><button type="submit">Enviar visita</button></div>
+  </form>
+</main>
+</html>
